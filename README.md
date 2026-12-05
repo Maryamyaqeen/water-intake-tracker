@@ -53,7 +53,7 @@ VITE_FIREBASE_APP_ID=
 4. Run `npm run dev` and open `http://localhost:5173`
 
 ## Live Link
-Add the Vercel link here after deploying.
+https://water-intake-tracker-app.vercel.app
 
 ## Author
 Maryam
